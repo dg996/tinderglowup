@@ -110,7 +110,7 @@ MIT License - feel free to use, modify, and distribute!
 ## 🙏 Credits
 
 - Built with Google's Gemini 2.5 Flash Image model
-- Created by [Domenico Gagliardi](https://github.com/yourusername)
+- Created by [Domenico Gagliardi](https://x.com/DG_9_6)
 - Inspired by the need for better dating profile photos
 
 ## ⭐ Show Your Support
